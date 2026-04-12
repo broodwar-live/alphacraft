@@ -1,0 +1,37 @@
+[project]
+name = "cerebrate"
+version = "0.1.0"
+description = "ML agent for StarCraft: Brood War competitive play"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = [
+    "torch>=2.0",
+    "numpy>=1.26",
+    "tensorboard>=2.15",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=4.0",
+    "ruff>=0.4",
+    "mypy>=1.10",
+]
+
+[build-system]
+requires = ["setuptools>=69.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "UP"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
