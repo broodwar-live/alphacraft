@@ -13,8 +13,8 @@ class EloTracker:
     Uses standard Elo with K-factor decay as games accumulate.
     """
 
-    ratings: dict[str, float] = field(default_factory=lambda: {"cerebrate": 1200.0})
-    games_played: dict[str, int] = field(default_factory=lambda: {"cerebrate": 0})
+    ratings: dict[str, float] = field(default_factory=lambda: {"alphacraft": 1200.0})
+    games_played: dict[str, int] = field(default_factory=lambda: {"alphacraft": 0})
 
     def k_factor(self, player: str) -> float:
         """Higher K for fewer games (faster initial convergence)."""

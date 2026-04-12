@@ -7,7 +7,7 @@ the model improves through self-play and matches against a pool of opponents
 Uses PPO (Proximal Policy Optimization) with GAE (Generalized Advantage Estimation).
 
 Usage:
-    python -m cerebrate.training.rl --checkpoint models/imitation-latest.pt --num-envs 16
+    python -m alphacraft.training.rl --checkpoint models/imitation-latest.pt --num-envs 16
 """
 
 from __future__ import annotations
@@ -18,7 +18,7 @@ from pathlib import Path
 
 import torch
 
-from cerebrate.model.policy import CerebratePolicy
+from alphacraft.model.policy import AlphacraftPolicy
 
 logger = logging.getLogger(__name__)
 
@@ -66,7 +66,7 @@ def main() -> None:
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
-    model = CerebratePolicy().to(device)
+    model = AlphacraftPolicy().to(device)
     if args.checkpoint.exists():
         model.load_state_dict(torch.load(args.checkpoint, map_location=device, weights_only=True))
         logger.info("Loaded checkpoint from %s", args.checkpoint)

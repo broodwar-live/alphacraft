@@ -8,7 +8,7 @@ CHECKPOINT_DIR="models/imitation"
 
 mkdir -p "$CHECKPOINT_DIR"
 
-python -m cerebrate.training.imitation \
+python -m alphacraft.training.imitation \
     --replays "$REPLAY_DIR" \
     --epochs "$EPOCHS" \
     --checkpoint-dir "$CHECKPOINT_DIR"

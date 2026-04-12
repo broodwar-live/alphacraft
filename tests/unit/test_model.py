@@ -2,10 +2,10 @@
 
 import torch
 
-from cerebrate.model.encoder import EntityEncoder, SpatialEncoder
-from cerebrate.model.core import TemporalCore
-from cerebrate.model.heads import MacroHead, MicroHead, ValueHead
-from cerebrate.model.policy import CerebratePolicy
+from alphacraft.model.encoder import EntityEncoder, SpatialEncoder
+from alphacraft.model.core import TemporalCore
+from alphacraft.model.heads import MacroHead, MicroHead, ValueHead
+from alphacraft.model.policy import AlphacraftPolicy
 
 
 BATCH = 2
@@ -71,15 +71,15 @@ class TestHeads:
 
 class TestEloTracker:
     def test_rating_update(self) -> None:
-        from cerebrate.eval.metrics import EloTracker
+        from alphacraft.eval.metrics import EloTracker
 
         tracker = EloTracker()
-        tracker.update("cerebrate", "opponent_a", a_won=True)
-        assert tracker.ratings["cerebrate"] > 1200.0
+        tracker.update("alphacraft", "opponent_a", a_won=True)
+        assert tracker.ratings["alphacraft"] > 1200.0
         assert tracker.ratings["opponent_a"] < 1200.0
 
     def test_expected_score_symmetric(self) -> None:
-        from cerebrate.eval.metrics import EloTracker
+        from alphacraft.eval.metrics import EloTracker
 
         tracker = EloTracker()
         e = tracker.expected_score(1200.0, 1200.0)

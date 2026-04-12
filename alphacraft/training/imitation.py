@@ -5,10 +5,10 @@ given the game state, bootstrapping macro strategy and basic micro patterns
 before RL self-play refinement.
 
 Training data comes from parsed .rep files via the replay-parser crate, processed
-into (state, action) pairs by the cerebrate.replay module.
+into (state, action) pairs by the alphacraft.replay module.
 
 Usage:
-    python -m cerebrate.training.imitation --replays data/replays/ --epochs 50
+    python -m alphacraft.training.imitation --replays data/replays/ --epochs 50
 """
 
 from __future__ import annotations
@@ -21,13 +21,13 @@ import torch
 import torch.nn as nn
 from torch.utils.data import DataLoader
 
-from cerebrate.model.policy import CerebratePolicy
+from alphacraft.model.policy import AlphacraftPolicy
 
 logger = logging.getLogger(__name__)
 
 
 def train_epoch(
-    model: CerebratePolicy,
+    model: AlphacraftPolicy,
     loader: DataLoader,  # type: ignore[type-arg]
     optimizer: torch.optim.Optimizer,
     device: torch.device,
@@ -67,7 +67,7 @@ def main() -> None:
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     logger.info("Training on %s", device)
 
-    model = CerebratePolicy().to(device)
+    model = AlphacraftPolicy().to(device)
     optimizer = torch.optim.AdamW(model.parameters(), lr=args.lr)
 
     # TODO: Build dataset from parsed replays

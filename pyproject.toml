@@ -1,5 +1,5 @@
 [project]
-name = "cerebrate"
+name = "alphacraft"
 version = "0.1.0"
 description = "ML agent for StarCraft: Brood War competitive play"
 requires-python = ">=3.12"

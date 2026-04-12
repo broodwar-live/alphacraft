@@ -1,4 +1,4 @@
-# bw-cerebrate
+# alphacraft
 
 A machine learning agent for StarCraft: Brood War competitive 1v1 play.
 

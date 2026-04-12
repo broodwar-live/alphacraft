@@ -1,4 +1,4 @@
-# bw-cerebrate
+# alphacraft
 
 A machine learning agent for StarCraft: Brood War competitive 1v1 play, combining imitation learning from pro replays with reinforcement learning through self-play.
 
@@ -8,7 +8,7 @@ This project is not affiliated with, endorsed by, or associated with Blizzard En
 
 ## Overview
 
-bw-cerebrate learns to play Brood War at a competitive level through two phases:
+alphacraft learns to play Brood War at a competitive level through two phases:
 
 1. **Imitation learning** — supervised training on professional replay data to learn macro strategy, build orders, and army positioning
 2. **Reinforcement learning** — self-play and play against bot pools to refine tactics and discover novel strategies beyond human play
@@ -49,7 +49,7 @@ Pro replay files (`.rep`) are parsed using [replay-parser](https://github.com/br
 ## Project Structure
 
 ```
-bw-cerebrate/
+alphacraft/
 ├── agent/                  # C++ BWAPI bot client
 │   ├── src/
 │   │   ├── bot.cpp         # BWAPI event handlers
@@ -58,7 +58,7 @@ bw-cerebrate/
 │   │   └── actions.cpp     # Model output → BWAPI commands
 │   ├── include/
 │   └── CMakeLists.txt
-├── cerebrate/              # Python ML package
+├── alphacraft/             # Python ML package
 │   ├── model/              # Neural network architecture
 │   ├── training/           # Imitation + RL training loops
 │   ├── replay/             # Replay → training data pipeline
@@ -95,10 +95,10 @@ cmake .. && make
 
 ```bash
 # Phase 1: Imitation learning from pro replays
-python -m cerebrate.training.imitation --replays data/replays/ --epochs 50
+python -m alphacraft.training.imitation --replays data/replays/ --epochs 50
 
 # Phase 2: Reinforcement learning via self-play
-python -m cerebrate.training.rl --checkpoint models/imitation-latest.pt --num-envs 16
+python -m alphacraft.training.rl --checkpoint models/imitation-latest.pt --num-envs 16
 ```
 
 ## Roadmap

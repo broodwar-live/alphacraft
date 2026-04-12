@@ -8,7 +8,7 @@ from .encoder import EntityEncoder, SpatialEncoder
 from .heads import MacroHead, MicroHead, ValueHead
 
 
-class CerebratePolicy(nn.Module):
+class AlphacraftPolicy(nn.Module):
     """Complete policy network for StarCraft: Brood War.
 
     Processes spatial map features, per-unit entity features, and scalar

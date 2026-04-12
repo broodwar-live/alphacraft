@@ -17,6 +17,6 @@
 ///   4. Translate actions into BWAPI commands (actions.cpp)
 
 int main() {
-    std::cout << "cerebrate-agent: awaiting BWAPI integration\n";
+    std::cout << "alphacraft-agent: awaiting BWAPI integration\n";
     return 0;
 }
