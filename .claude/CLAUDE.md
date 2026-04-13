@@ -10,7 +10,7 @@ This project is not affiliated with, endorsed by, or associated with Blizzard En
 
 - **Python** (PyTorch) for model definition, training, and evaluation
 - **C++** (BWAPI + OpenBW) for game interaction and real-time inference
-- **Rust** (via replay-parser) for training data extraction from .rep files
+- **Rust** (via bw-engine) for training data extraction from .rep files
 
 Two-phase training: imitation learning from pro replays, then RL self-play.
 
@@ -32,6 +32,6 @@ Two-phase training: imitation learning from pro replays, then RL self-play.
 
 ## Key Dependencies
 
-- [replay-parser](https://github.com/broodwar-live/replay-parser) — Rust crate for .rep parsing, provides training data
+- [bw-engine](https://github.com/broodwar-live/bw-engine) — Rust crate for .rep parsing, provides training data
 - [OpenBW](https://github.com/OpenBW/openbw) — headless BW engine for training at scale
 - [BWAPI](https://github.com/bwapi/bwapi) — standard bot API for StarCraft: Brood War

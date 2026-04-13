@@ -44,7 +44,7 @@ The agent interfaces with the game through [BWAPI](https://github.com/bwapi/bwap
 
 ### Replay Pipeline
 
-Pro replay files (`.rep`) are parsed using [replay-parser](https://github.com/broodwar-live/replay-parser) to extract training features: build orders, army compositions, APM patterns, and command sequences with full game state reconstruction.
+Pro replay files (`.rep`) are parsed using [bw-engine](https://github.com/broodwar-live/bw-engine) to extract training features: build orders, army compositions, APM patterns, and command sequences with full game state reconstruction.
 
 ## Project Structure
 
@@ -114,8 +114,8 @@ python -m alphacraft.training.rl --checkpoint models/imitation-latest.pt --num-e
 
 ## Related Projects
 
-- [broodwar-live/replay-parser](https://github.com/broodwar-live/replay-parser) — Rust replay parser used for training data extraction
-- [broodwar-live/broodwar](https://github.com/broodwar-live/broodwar) — broodwar.live web platform
+- [broodwar-live/bw-engine](https://github.com/broodwar-live/bw-engine) — Rust replay parser used for training data extraction
+- [broodwar-live/broodwar.live](https://github.com/broodwar-live/broodwar.live) — broodwar.live web platform
 
 ## License
 
