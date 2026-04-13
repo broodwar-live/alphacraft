@@ -1,3 +1,5 @@
+🌏 [한국어](README.ko.md)
+
 # alphacraft
 
 A machine learning agent for StarCraft: Brood War competitive 1v1 play, combining imitation learning from pro replays with reinforcement learning through self-play.
