@@ -1,8 +1,17 @@
 🇺🇸 [English](README.md)
 
-# alphacraft
+<p align="center">
+  <a href="https://github.com/broodwar-live/alphacraft#readme">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.png">
+      <img alt="alphacraft: learning Brood War from pro replays, early stage" src=".github/assets/banner-light.png" width="100%">
+    </picture>
+  </a>
+</p>
 
 StarCraft: Brood War 경쟁 1대1 플레이를 위한 머신러닝 에이전트로, 프로 리플레이를 통한 모방 학습과 셀프 플레이를 통한 강화 학습을 결합합니다.
+
+> **상태:** 초기 단계입니다. 모델과 학습 코드는 초안이며, 아직 학습된 에이전트는 없습니다.
 
 ## 법적 고지
 

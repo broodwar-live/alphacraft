@@ -1,8 +1,17 @@
 🇰🇷 [한국어](README.ko.md)
 
-# alphacraft
+<p align="center">
+  <a href="https://github.com/broodwar-live/alphacraft#readme">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.png">
+      <img alt="alphacraft: learning Brood War from pro replays, early stage" src=".github/assets/banner-light.png" width="100%">
+    </picture>
+  </a>
+</p>
 
 A machine learning agent for StarCraft: Brood War competitive 1v1 play, combining imitation learning from pro replays with reinforcement learning through self-play.
+
+> **Status:** early stage. The model and training code are a first draft, and no agent has been trained yet. See the [roadmap](#roadmap).
 
 ## Legal Disclaimer
 
